@@ -1,0 +1,26 @@
+<form action="" method="post">
+    {% csrf_token %}
+    <p>
+        <label for="firstname">First name :</label>
+        <input type="text" name="firstname" id="firstname" required>
+    </p>
+
+    <p>
+        <label for="lastname">Last name :</label>
+        <input type="text" name="lastname" id="lastname" required>
+    </p>
+
+    <p>
+        <label for="email">Email :</label>
+        <input type="email" name="email" id="email" required>
+    </p>
+
+    <p>
+        <label for="message">Message :</label><br>
+        <textarea name="message" id="message" rows="5" cols="40" required></textarea>
+    </p>
+
+    <p>
+        <input type="submit" value="Envoyer">
+    </p>
+</form>

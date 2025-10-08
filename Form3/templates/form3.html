@@ -1,0 +1,9 @@
+{% load  crispy_forms_tags %}
+<form action="" method="POST">
+    {% csrf_token %}
+    {{ mycontactform3|crispy}}
+
+    <p>
+        <input type="submit" value="Envoyer">
+    </p>
+</form>
